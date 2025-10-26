@@ -6,17 +6,33 @@ __pycache__/
 *.pyd
 .venv/
 venv/
+.ipynb_checkpoints/
+
+# env & secrets
 .env
+.env.*
 *.env
-.venv/Lib/site-packages/fastapi/applications.py
+
 # === Frontend Node.js ===
 node_modules/
 dist/
+.next/
+.vite/
+build/
+.cache/
 
 # === OS / Editor ===
 .DS_Store
 .vscode/
 .idea/
+.python-version  # pyenv local version file
 
-# === Log files ===
+# === Logs / coverage / tooling ===
 *.log
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
